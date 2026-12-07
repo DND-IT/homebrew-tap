@@ -5,10 +5,10 @@ class GhReleaseDownloadStrategy < AbstractDownloadStrategy
 
     filename = File.basename(@url)
     cached_location.dirname.mkpath
-    safe_system gh_bin, "release", "download", version.to_s,
-                "--repo", "DND-IT/launchpad",
-                "--pattern", filename,
-                "--output", cached_location.to_s
+    system_command! gh_bin, args: ["release", "download", version.to_s,
+                                   "--repo", "DND-IT/launchpad",
+                                   "--pattern", filename,
+                                   "--output", cached_location.to_s]
   end
 
   def cached_location
