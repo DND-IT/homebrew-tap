@@ -23,19 +23,19 @@ end
 class Launchpad < Formula
   desc "Launchpad CLI — deploy apps to the PaaS platform"
   homepage "https://github.com/DND-IT/launchpad"
-  version "1.3.0"
+  version "1.4.0"
 
   depends_on "gh"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/DND-IT/launchpad/releases/download/1.3.0/launchpad_1.3.0_darwin_arm64.tar.gz",
+      url "https://github.com/DND-IT/launchpad/releases/download/1.4.0/launchpad_1.4.0_darwin_arm64.tar.gz",
           using: GhReleaseDownloadStrategy
-      sha256 "e4c9b0fa04746cd3e5f3a4490c2cab72038cee74628a5e420cf6492de491ee44"
+      sha256 "2219b08f885bb60d0e244cce033357af8458c5c836370a694a38007b2114bc11"
     else
-      url "https://github.com/DND-IT/launchpad/releases/download/1.3.0/launchpad_1.3.0_darwin_amd64.tar.gz",
+      url "https://github.com/DND-IT/launchpad/releases/download/1.4.0/launchpad_1.4.0_darwin_amd64.tar.gz",
           using: GhReleaseDownloadStrategy
-      sha256 "ea5f2524c03504cd0025007cd8cc1789d7ecb08e0c8933d80125b34ce0b39bf8"
+      sha256 "a1228dfdc766efc752775ffc1a20cd4bfb58361d7e4026a8b211f68437a85b5d"
     end
   end
 
